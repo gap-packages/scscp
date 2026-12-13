@@ -1,13 +1,3 @@
-<?LaTeX ExtraPreamble="\usepackage[pdftex]{graphicx}"?>
-
-<?xml version="1.0" encoding="UTF-8"?>
-
-<!DOCTYPE Book SYSTEM "gapdoc.dtd" [
-  <#Include SYSTEM "_entities.xml">
-] >
-
-<Book Name="scscp">
-
 <TitlePage>
   <Title>&SCSCP;</Title>
   <Subtitle>Symbolic Computation Software Composability Protocol</Subtitle>
@@ -101,25 +91,3 @@ Versions history:
 </Colophon>
 
 </TitlePage>
-
-<TableOfContents/>
-
-<Body>
-
-<#Include SYSTEM "preface.xml">
-<#Include SYSTEM "install.xml">
-<#Include SYSTEM "streams.xml">
-<#Include SYSTEM "openmath.xml">
-<#Include SYSTEM "server.xml"> 
-<#Include SYSTEM "client.xml">
-<#Include SYSTEM "examples.xml">
-<#Include SYSTEM "parallel.xml">
-<#Include SYSTEM "service.xml"> 
-
-</Body>
-
-<Bibliography Databases="manual"/>
-
-<TheIndex/>
-
-</Book>

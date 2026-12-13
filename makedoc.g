@@ -6,10 +6,24 @@ if fail = LoadPackage("AutoDoc", "2022.07.10") then
 fi;
 
 AutoDoc(rec(
-    autodoc := true,
+    scaffold := rec(
+        TitlePage := false,
+        includes := [
+            "preface.xml",
+            "install.xml",
+            "streams.xml",
+            "openmath.xml",
+            "server.xml",
+            "client.xml",
+            "examples.xml",
+            "parallel.xml",
+            "service.xml",
+        ],
+        bib := "manual",
+    ),
     extract_examples := true,
     gapdoc := rec(
-        main := "manual.xml",
+        LaTeXOptions := rec( LateExtraPreamble := "\\usepackage[pdftex]{graphicx}" ),
         files := [
             "lib/connect.gd",
             "lib/openmath.gd",
@@ -22,5 +36,4 @@ AutoDoc(rec(
             "tracing/tracing.g",
         ],
     ),
-    scaffold := rec( MainPage := false, TitlePage := false ),
 ));
