@@ -17,7 +17,7 @@ or to wait until the fastest result will be available.
 <Ref Var="SCSCPservers" /> is
 a list of hosts and ports to search for &SCSCP; services 
 (which may be not only represented by &GAP; services, but also
-by another &SCSCP;-compliant systems). 
+by other &SCSCP;-compliant systems). 
 <P/>
 It is used by parallel skeletons <Ref Func="ParQuickWithSCSCP" />
 and <Ref Func="ParListWithSCSCP" />.
@@ -37,7 +37,7 @@ The initial value of this variable is specified in the file
 <Section Label="MasterWorker">
 <Heading>MasterWorker skeleton</Heading>
 
-In this section we will present more general framework to run parallel 
+In this section we will present a more general framework to run parallel 
 computations, which has a number of useful features:
 <List>
 <Item>
@@ -51,11 +51,11 @@ will work in UNIX/Linux, Mac OS X and MS Windows;
 it may orchestrate both &GAP; and non-&GAP; &SCSCP; servers;
 </Item>
 <Item>
-if one of servers (i.e. workers) will be lost, it will retry the
+if one of the servers (i.e. workers) will be lost, it will retry the
 computation on another available server;
 </Item>
 <Item>
-it allows to add dynamically new workers during the computation
+it allows one to add dynamically new workers during the computation
 on hostnames and ports from a range previously declared in
 <Ref Var="SCSCPservers" />.
 </Item>
@@ -65,7 +65,7 @@ To configure this functionality,
 the file <File>scscp/configpar.g</File> assigns the global variable 
 <C>SCSCPservers</C> which specifies a list of hosts and ports to 
 search for &SCSCP; services (which may be not only represented by 
-&GAP; services, but also by another &SCSCP;-compliant systems). 
+&GAP; services, but also by other &SCSCP;-compliant systems). 
 See comments in this file for further instructions.
 
 <#Include Label="ParListWithSCSCP">
@@ -109,7 +109,7 @@ KaratsubaPolynomialMultiplicationExtRepByString:=function(s1,s2)
 end;;
 ]]></Log>
 
-and finally add the following lines to made it available as an &SCSCP; 
+and finally add the following lines to make it available as an &SCSCP; 
 procedure under the name <C>WS_Karatsuba</C>:
 
 <Log><![CDATA[
@@ -125,8 +125,8 @@ This function provides a "bridge" between the client's function
 <C>KaratsubaPolynomialMultiplicationWS</C> and the server's function 
 <C>KaratsubaPolynomialMultiplicationExtRep</C>, which performs the 
 actual work on the server. <C>WS_Karatsuba</C> converts its string arguments
-into internal representation of univariate polynomials (basically, lists of 
-integers) and then converts the result back into string (since such data
+into the internal representation of univariate polynomials (basically, lists of 
+integers) and then converts the result back into a string (since such data
 exchange format was chosen).
 
 <Alt Only="LaTeX">
@@ -145,7 +145,7 @@ w := KaratsubaPolynomialMultiplicationExtRep(
 ...
 ]]></Log>
 
-and this can be done straightforwardly - we replace two first calls by
+and this can be done straightforwardly - we replace the first two calls by
 calls of the appropriate &SCSCP; services, then perform the 3rd call locally
 and then collect the results from the two remote calls:
           

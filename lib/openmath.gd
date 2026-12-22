@@ -34,12 +34,12 @@
 ##  function returns <K>fail</K> instead of an error message like the function
 ##  <Ref BookName="OpenMath" Func="OMGetObject" /> does. Returning <K>fail</K>
 ##  is useful when <C>OMGetObjectWithAttributes</C> is used inside
-##  accept-evaluate-return loop.
+##  the accept-evaluate-return loop.
 ##  <P/>
 ##  As an example, the file <File>scscp/tst/omdemo.om</File> contains some 
 ##  &OpenMath; objects, including those from the SCSCP Specification 
 ##  <Cite Key="SCSCP"/>. We can retrieve them from this file,
-##  preliminary installing some SCSCP procedures
+##  preliminarily installing some SCSCP procedures
 ##  using the function <Ref Func="InstallSCSCPprocedure"/>:
 ##  <Example>
 ##  <![CDATA[

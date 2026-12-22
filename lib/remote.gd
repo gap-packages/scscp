@@ -129,7 +129,7 @@ DeclareOperation( "RetrieveRemoteObject", [ IsRemoteObject ] );
 ##  <Description>
 ##  Removes any value currently bound to the global variable 
 ##  determined by <A>remoteobject</A> at the &SCSCP; server, 
-##  and returns <K>true</K> or <K>false</K> dependently on 
+##  and returns <K>true</K> or <K>false</K> depending on 
 ##  whether this action was successful or not. 
 ##  <Example>
 ##  <![CDATA[

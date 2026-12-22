@@ -19,7 +19,7 @@
 ##  Returns the current date in the ISO-8601 YYYY-MM-DD format. 
 ##  This is an internal function of the package which is used 
 ##  by the &SCSCP; server to generate the transient content 
-##  dictionary, accordingly to the definition of the &OpenMath; 
+##  dictionary, according to the definition of the &OpenMath; 
 ##  symbol <C>meta.CDDate</C>.
 ##  <Log>
 ##  <![CDATA[
@@ -118,7 +118,7 @@ end);
 ##    integer
 ##  </Returns>	 
 ##  <Description>
-##  Returns the current volume of the memory used by &GAP; in kylobytes. 
+##  Returns the current volume of the memory used by &GAP; in kilobytes. 
 ##  This is equivalent to calling <File>ps -p &lt;PID> -o vsz</File>, where
 ##  <C>&lt;PID></C> is the process ID of the &GAP; process. This is an 
 ##  internal function of the package which is used by the &SCSCP; server to 

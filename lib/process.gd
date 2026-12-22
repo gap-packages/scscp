@@ -53,7 +53,7 @@ DeclareCategoryCollections( "IsProcess" );
 ##     given by <A>server</A> and <A>port</A> or encapsulated in the
 ##     <A>connection</A>. Returns an object in
 ##     the category <C>IsProcess</C> for the subsequent
-##     waiting the result from its underlying stream.
+##     waiting for the result from its underlying stream.
 ##     <P/>
 ##     It accepts the following options:
 ##     <List>
@@ -90,7 +90,7 @@ DeclareCategoryCollections( "IsProcess" );
 ##         does the following: if <C>N=1</C>, it will report about the CPU 
 ##         time in milliseconds required to compute the result; if <C>N=2</C> 
 ##         it will additionally report about the amount of memory used by 
-##         &GAP; in bytes will be returned (using the output of 
+##         &GAP; in bytes (using the output of 
 ##         <Ref Func="MemoryUsageByGAPinKbytes" /> converted to bytes);
 ##         if <C>N=3</C> it will additionally report the amount of memory 
 ##         in bytes used by the resulting object and its subobjects (using 
@@ -120,7 +120,7 @@ DeclareGlobalFunction ( "NewProcess" );
 ##  </Returns>	 
 ##     <Description>
 ##       The function waits, if necessary, until the underlying stream 
-##       of the process will contain some data, then reads the appropriate 
+##       of the process contains some data, then reads the appropriate 
 ##       &OpenMath; object from this stream and closes it.
 ##       <P/>
 ##       It has the option <C>output</C> which may have two values:
@@ -136,8 +136,8 @@ DeclareGlobalFunction ( "NewProcess" );
 ##                             without its evaluation.
 ##       </Item>
 ##       </List>
-##  In the following example we demonstrate combination of the two 
-##  previous functions to send request and get result, calling the 
+##  In the following example we demonstrate a combination of the two 
+##  previous functions to send a request and get the result, calling the 
 ##  procedure <C>WS_Factorial</C>, installed in the previous chapter: 
 ##  <Example>
 ##  <![CDATA[
@@ -169,7 +169,7 @@ DeclareGlobalFunction ( "CompleteProcess" );
 ##  <Description>
 ##  The function is supposed to send an <Q>out-of-band</Q>
 ##  interrupt signal to the server.
-##  Current implementation works only when the server is running as
+##  The current implementation works only when the server is running as
 ##  <Q>localhost</Q> by sending a <C>SIGINT</C> to the server 
 ##  using its PID contained in the <A>process</A>. It will do nothing
 ##  if the server is running remotely, as the &SCSCP; specification 
@@ -195,10 +195,10 @@ DeclareGlobalFunction ( "TerminateProcess" );
 ##    list of records with components <C>object</C> and <C>attributes</C> 
 ##  </Returns>         
 ##  <Description>
-##  The function collects results of from each process given in the argument,
+##  The function collects results from each process given in the argument,
 ##  and returns the list, <M>i</M>-th entry of which is the result obtained
 ##  from the <M>i</M>-th process. The function accepts both one argument that 
-##  is a list of processes, and arbitrary number of arguments, each of them 
+##  is a list of processes, and an arbitrary number of arguments, each of them 
 ##  being a process.
 ##  <Example>
 ##  <![CDATA[
@@ -236,7 +236,7 @@ DeclareGlobalFunction ( "SynchronizeProcesses" );
 ##  The function waits for the result from each process given in the argument,
 ##  and returns the result coming first, terminating all remaining processes at 
 ##  the same time. The function accepts both one argument that is a list of 
-##  processes, and arbitrary number of arguments, each of them being a process.
+##  processes, and an arbitrary number of arguments, each of them being a process.
 ##  <Example>
 ##  <![CDATA[
 ##  gap> a:=NewProcess( "WS_Factorial", [10], "localhost", 26133 );
@@ -270,13 +270,13 @@ DeclareGlobalFunction ( "FirstProcess" );
 ##  <Description>
 ##  The function waits for the result from each process given in the argument,
 ##  and stops waiting as soon as the first <K>true</K> is returned, abandoning
-##  all remaining processes. It returns a list containing a records with 
+##  all remaining processes. It returns a list containing a record with 
 ##  components <C>object</C> and <C>attributes</C> at the position corresponding
 ##  to the process that returned <K>true</K>. If none of the processes 
 ##  returned true, it will return a complete list of procedure call results.
 ##  <P/>
 ##  The function accepts both one argument that is a list of 
-##  processes, and arbitrary number of arguments, each of them being a process.
+##  processes, and an arbitrary number of arguments, each of them being a process.
 ##  <P/>
 ##  In the first example, the second call returns <K>true</K>:
 ##  <Example>

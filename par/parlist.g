@@ -20,7 +20,7 @@ SCSCPprocesses:=[];
 ##  </Returns>          
 ##  <Description>
 ##  If an error occurs during a call of <Ref Func="ParQuickWithSCSCP" />
-##  and <Ref Func="ParListWithSCSCP" />, some of parallel requests may
+##  and <Ref Func="ParListWithSCSCP" />, some of the parallel requests may
 ##  be still running at the remaining services, making them inaccessible
 ##  for further procedure calls. <Ref Func="SCSCPreset" /> resets them
 ##  by closing all open streams to &SCSCP; servers.

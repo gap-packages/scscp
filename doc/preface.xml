@@ -13,11 +13,11 @@ another computer algebra system but also another instance of the &GAP; system
 or even, for example, an external Java or C/C++ application via libraries
 <URL>http://java.symcomp.org/</URL> 
 or <URL>http://www.imcce.fr/Equipes/ASD/trip/scscp/</URL>
-providing an &SCSCP; API. Such communication will go into seamless manner 
+providing an &SCSCP; API. Such communication will go in a seamless manner 
 for the &GAP; user, since all conversions from &GAP; to &OpenMath; and
 vice versa will be performed in the background. See the SCSCP protocol
 page <URL>https://www.openmath.org/standard/scscp/</URL> for the details
-about computer algebra systems and other sotware supporting &SCSCP;
+about computer algebra systems and other software supporting &SCSCP;
 <P/>
 
 The &SCSCP; package for &GAP; has two main components:
@@ -26,7 +26,7 @@ The &SCSCP; package for &GAP; has two main components:
 <Item>SCSCP client.</Item>
 </List>
 
-There are several ways to start &GAP; &SCSCP; server:
+There are several ways to start the &GAP; &SCSCP; server:
 <List>
     <Item>call <Ref Func="RunSCSCPserver" /> from the &GAP; session specifying the 
         server name and the port number from the &GAP; session;
@@ -49,7 +49,7 @@ by the Internet Assigned Numbers Authority (IANA) in November 2007, see
 <URL>http://www.iana.org/assignments/port-numbers</URL>.
 <P/>
 
-When the server accepts a connection from client, it starts the 
+When the server accepts a connection from a client, it starts the 
 "accept-evaluate-return" loop:
 <List>
 <Item>accepts the <C>"procedure&uscore;call";</C> message;</Item>
@@ -62,8 +62,8 @@ When the server accepts a connection from client, it starts the
 The server works in a "multi-user" mode. When one client is connected, 
 the server is busy for other clients. As soon as the computation is finished 
 and the client is disconnected, the server is waiting for the next connection, 
-and normally it never stops until it will be terminated by the service provider. 
-The server maintain a queue of five incoming connections (this parameter
+and normally it never stops until it is terminated by the service provider. 
+The server maintains a queue of five incoming connections (this parameter
 can be easily modified), and on each iteration evaluates the next request from the queue.
 <P/>
     
@@ -78,9 +78,9 @@ The SCSCP client:
 </Item>
 </List>
 
-On the top of this functionality we built a set of instructions for simple 
+On top of this functionality we built a set of instructions for simple 
 parallel computations framework using the &SCSCP; protocol, which allows
-to send several procedure calls in parallel and then collect all results or 
+one to send several procedure calls in parallel and then collect all results or 
 pick up the first available result, and implements the master-worker skeleton. 
 These tools are presented in the Chapter <Ref Label="Parallel"/>.
 <P/>

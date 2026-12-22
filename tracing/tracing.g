@@ -255,7 +255,7 @@ end);
 ##  GNU Public License and available from
 ##  <URL>http://www.mathematik.uni-marburg.de/~eden/?content=EdenTV</URL>.
 ##  <P/>
-##  Called with the string containing the name of the test, this functions
+##  Called with the string containing the name of the test, this function
 ##  turns on writing information about key activity events into trace files in
 ##  current directories for the client and servers listed <Ref
 ##  Var="SCSCPservers" />. The trace file will have the name of the format
@@ -284,13 +284,13 @@ end);
 ##  <Alt Only="LaTeX">\vspace{10pt}\centerline{\resizebox{150mm}{!}{\includegraphics{img/euler.pdf}}}</Alt>
 ##  <Alt Only="HTML">&lt;img src="img/euler.jpg" align="left" /></Alt>
 ##  <Alt Only="Text">/See diagrams in HTML and PDF versions of the manual/</Alt>
-##  The diagrams (made on an dual core MacBook laptop), shows that in the first
-##  case parallelising is efficient and master successfully distributes load to
+##  The diagrams (made on a dual core MacBook laptop), show that in the first
+##  case parallelising is efficient and the master successfully distributes load to
 ##  workers, while in the second case a single computation is just too short,
 ##  so most of the time is spent on communication. To parallelize the Euler's
 ##  function example efficiently, tasks must rather be grouped in chunks, which
-##  should be enough large to reduce the communication overload, but enough
-##  small to ensure that tasks are evenly distributed.
+##  should be large enough to reduce the communication overload, but small enough
+##  to ensure that tasks are evenly distributed.
 ##  <P/>
 ##  Of course, tracing can be used to investigate communication between a client
 ##  and a single server in a non-parallel context as well. For this purpose,

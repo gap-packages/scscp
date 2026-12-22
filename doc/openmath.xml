@@ -1,7 +1,7 @@
 <Chapter Label="SCSCPmessages">
 <Heading>Message exchange by &SCSCP;</Heading>    
 
-To ensure the message exchange as required by &SCSCP; specification, the 
+To ensure the message exchange as required by the &SCSCP; specification, the 
 &SCSCP; package extends the global record <C>OMsymRecord</C> from the 
 &OpenMath; package with new entries to support &scscp1; and &scscp2; 
 content dictionaries (<Cite Key="scscp1cd"/>, <Cite Key="scscp2cd"/>), 
@@ -15,7 +15,7 @@ documented below.
 
 Note that functions documented in this chapter belong to the middle-level 
 interface, and the user may find it more convenient to use functions 
-developed on top of them and explained in next chapters.
+developed on top of them and explained in the next chapters.
 
 <Section Label="SCSCPclient">
 <Heading>Communication with the &SCSCP; server</Heading>
@@ -45,7 +45,7 @@ demonstrate the usage of the session ID <C>sid</C> and the function
 <C>RandomString</C> from the &OpenMath; package to produce some unique 
 call identifier.
 The call ID is a mandatory attribute for any procedure call, however, 
-it is not nesessarily random; for example, it may be just a string 
+it is not necessarily random; for example, it may be just a string 
 with the number of the procedure call.
 <Example><![CDATA[
 gap> stream:=InputOutputTCPStream( "localhost", 26133 );

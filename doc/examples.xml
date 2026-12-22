@@ -27,9 +27,9 @@ final part of the startup screen may look as follows:
 
 See further self-explanatory comments in the file 
 <File>scscp/example/myserver.g</File>.
-There also some test files in the directory <File>scscp/tst/</File>
+There are also some test files in the directory <File>scscp/tst/</File>
 supplied with detailed comments. First, you may use demonstration
-files, preliminary turning on the demonstration mode as it is
+files, preliminarily turning on the demonstration mode as it is
 explained in these files, or just executing step by step each command
 from <File>scscp/tst/demo.g</File> and <File>scscp/tst/omdemo.g</File>.
 Then you can try to use files <File>scscp/tst/id512.g</File>, 
@@ -77,7 +77,7 @@ gap> IdStandardPresented512Group( H );
 [ 512, 2042 ]
 ]]></Example>
 
-The package &ANUPQ; requires <Package>UNIX</Package> environment 
+The package &ANUPQ; requires a <Package>UNIX</Package> environment 
 and it is natural to provide an identification service for groups of
 order 512 to make it available for other platforms.
 <P/>
@@ -86,7 +86,7 @@ Now we need to decide how the client will transmit a group to the server.
 Can we encode this group in &OpenMath;? But there is no content dictionary
 for PcGroups. Should we convert it to a permutation representation to be 
 able to use existing content dictionaries? But then the resulting &OpenMath;
-code will be not compact. However, the &SCSCP; protocol provides enough 
+code will not be compact. However, the &SCSCP; protocol provides enough 
 freedom for the user to select its own data representation, and since we 
 are linking together two copies of the same system, we may use the 
 <E>pcgs code</E> to pass the data to the server 
@@ -116,7 +116,7 @@ InstallSCSCPprocedure : procedure IdGroup512 installed.
 ]]></Log>
 
 Note that this function assumes that the argument is a valid code
-for some group of order 512, and we wish the client to make it
+for some group of order 512, and we wish the client to make
 sure that this is the case. To do this, and also for the client's
 convenience, we provide the client's counterpart for this 
 service. Here the group must be a pc-group of order 512, otherwise
@@ -136,7 +136,7 @@ gap> IdGroup512 := function( G )
 ]]></Example>
 
 Now the client can call the function <C>IdGroup512</C>, and the procedure
-of getting result is as much straightforward as using <C>IdGroup</C> for
+of getting result is as straightforward as using <C>IdGroup</C> for
 those groups where it works:
 
 <Example><![CDATA[
