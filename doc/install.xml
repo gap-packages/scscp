@@ -16,7 +16,7 @@ The &SCSCP; package is distributed in standard formats (<File>tar.gz</File>,
 <File>tar.bz2</File>) and can be obtained from 
 <URL>https://gap-packages.github.io/scscp/</URL> or from the &GAP; 
 web site (the latter also offers <File>win.zip</File>-archives). To install
-&SCSCP; package, put its <File>tar.gz</File>-archive into the <File>pkg</File>
+the &SCSCP; package, put its <File>tar.gz</File>-archive into the <File>pkg</File>
 subdirectory of your &GAP;4 installation and enter the command
 <C>tar -xzf scscp-X.X.X.tar.gz</C>, then the subdirectory <File>scscp</File>
 (containing subdirectories <File>doc</File>, <File>lib</File> etc.) will be created in
@@ -28,7 +28,7 @@ When there are no access rights to the root directory of the main &GAP;
 installation, it is also possible to install the package 
 <E>outside the &GAP; main directory</E> by unpacking it inside a 
 directory <File>MYGAPDIR/pkg</File>. Then to load the package
-&GAP; should be started with <C>-l ";MYGAPDIR"</C> option.
+&GAP; should be started with the <C>-l ";MYGAPDIR"</C> option.
 
 </Section>
 
@@ -36,9 +36,9 @@ directory <File>MYGAPDIR/pkg</File>. Then to load the package
 <Heading>Configuration files</Heading>
 
 There are four files in the package which may need to be modified
-to setup and customise the package.
+to set up and customise the package.
 
-The first three files are related with the server's functionality:
+The first three files are related to the server's functionality:
 
 <List>
 
@@ -79,14 +79,14 @@ all procedures which will be exposed to the client and finally starts the
 
 </List>
 
-The fourth file is related with the client's functionality for parallel computations:
+The fourth file is related to the client's functionality for parallel computations:
 
 <List>
 <Item>
 The file <File>scscp/configpar.g</File> assigns the global variable 
 <C>SCSCPservers</C> which specifies a list of hosts and ports to 
 search for &SCSCP; services (which may be not only represented by 
-&GAP; services, but also by another &SCSCP;-compliant systems). 
+&GAP; services, but also by other &SCSCP;-compliant systems). 
 It will be used to run parallel computations with the &SCSCP; 
 package (see Chapter <Ref Chap="Parallel" />). 
 </Item>

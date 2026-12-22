@@ -1,7 +1,7 @@
 <Chapter Label="UsingStreams">
 <Heading>Using streams</Heading>    
 
-The package implements new kind of &GAP; input-output streams, called
+The package implements a new kind of &GAP; input-output streams, called
 input-output TCP streams. Such streams are based on the functionality 
 for the TCP/IP protocol usage provided by the &GAP; package &IO;, and 
 may constitute an independent interest for &GAP; users.
@@ -10,7 +10,7 @@ may constitute an independent interest for &GAP; users.
 Input-output TCP streams are intended to support all operations, implemented
 for streams in &GAP;. It is assumed that all existing code using streams 
 should work with this kind of streams as well (please let us know, if you
-will notice that this is not the case!). We installed methods for
+notice that this is not the case!). We installed methods for
 input-output TCP streams to support the following operations:
 <Ref BookName="ref" Oper="ViewObj"/>,
 <Ref BookName="ref" Oper="PrintObj"/>,
@@ -44,7 +44,7 @@ The following example demonstrates the low-level interaction between client
 and server using input-output TCP stream, and shows how such streams are
 created in the function <Ref Func="RunSCSCPserver"/>. It uses some
 functions from the &IO; package (see the &IO; manual for their
-description). We will show step by step what is happens on server and
+description). We will show step by step what happens on server and
 client (of course, if you will try this example, the numbers denoting
 descriptors may be different).
 <P/>
@@ -79,7 +79,7 @@ Connecting to a remote socket via TCP/IP...
 ]]></Log>
 
 Now we are trying to connect to the server, and as soon as the connection 
-will be established, the stream will be created at the client side, and 
+is established, the stream will be created at the client side, and 
 we will see the output and the new &GAP; prompt:
 
 <Log><![CDATA[

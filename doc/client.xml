@@ -2,7 +2,7 @@
 <Heading>Client's functionality</Heading>    
 
 Sending and getting requests to the &SCSCP; server(s),
-the client operates with processes. Process is an abstraction 
+the client operates with processes. A process is an abstraction 
 which in other words may be also called a remote task. It encapsulates
 an input/output TCP stream (see <Ref Filt="IsInputOutputTCPStream" />) 
 from the client to the server and the process ID of the CAS running 
@@ -245,7 +245,7 @@ As we can see, the size of the message is almost three times shorter, and
 this is not the limit. Switching to binary &OpenMath; encoding in 
 combination with pickling and unpickling from &IO; package (see in the last
 Chapter) and special methods for pickling compressed vectors implemented
-in the <Package>Cvec</Package> available in &GAP;&nbsp;4.5 allow to 
+in the <Package>Cvec</Package> available in &GAP;&nbsp;4.5 allow one to 
 dramatically reduce the overhead for vectors and matrices over finite
 fields, making a roundtrip up to a thousand times faster. 
 
@@ -257,10 +257,10 @@ fields, making a roundtrip up to a thousand times faster.
 <Section Label="Remote">
 <Heading>Remote objects</Heading>
 
-The &SCSCP; package introduces new kind of objects - <E>remote objects</E>.
-They provide an opportunity to manipulate with objects on remote services
+The &SCSCP; package introduces a new kind of objects - <E>remote objects</E>.
+They provide an opportunity to manipulate objects on remote services
 without their actual transmitting over the network. Remote objects store
-the information that allows to access the original object: the server name 
+the information that allows one to access the original object: the server name 
 and the port number through which the object can be accessed, and the variable
 name under which it is stored in the remote system. Two remote objects are
 equal if and only if all these three parameters coincide.
@@ -276,7 +276,7 @@ First we show the example of the temporary remote object in a session. The
 procedure <C>PointImages</C> returns the set of images of a point <M>i</M>
 under the generators of the group <M>G</M>. First we create the symmetric
 group <M>S_3</M> on the client and store it remotely on the server 
-(call 1), then we compute set of images for <M>i=1,2</M> (calls 2,3) and 
+(call 1), then we compute the set of images for <M>i=1,2</M> (calls 2,3) and 
 finally demonstrate that we may retrieve the group from the server (call 4):
 
 <Example><![CDATA[
@@ -325,15 +325,15 @@ Thus, the usage of remote objects existing during a session reduces the
 network traffic, since we pass only references instead of actual &OpenMath;
 representation of an object. Also, the remote object on the server may
 accumulate certain information in its properties and attributes, which may
-not be included in it default &OpenMath; representation.
+not be included in its default &OpenMath; representation.
 <P/>
 
 Now we show remote objects which remain alive after the session is
 closed. Such remote objects may be accessed later, for example, by:
 <List>
 <Item>subsequent procedure calls from the same instance of &GAP; or another system;</Item>
-<Item>other instances of &GAP; or another systems (if the identifier of an object is known)</Item>
-<Item>another &SCSCP; servers which obtained a reference to such object as an argument of a procedure call.</Item>
+<Item>other instances of &GAP; or other systems (if the identifier of an object is known)</Item>
+<Item>other &SCSCP; servers which obtained a reference to such object as an argument of a procedure call.</Item>
 </List>
 
 <#Include Label="StoreAsRemoteObject"/>
@@ -361,7 +361,7 @@ gap> OMPrint(s);
 </OMOBJ>
 ]]></Example>
 
-This allows substitution of remote object as arguments into procedure calls 
+This allows substitution of remote objects as arguments into procedure calls 
 in the same manner like we do this with usual objects:
 
 <Example><![CDATA[

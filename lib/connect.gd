@@ -42,7 +42,7 @@ DeclareCategoryCollections( "IsSCSCPconnection" );
 ##  <C><A>hostname</A>:<A>port</A></C>, and <C>session_id</C>, which
 ##  is the result of calling <Ref Func="StartSCSCPsession"/> on
 ##  <C>tcpstream</C>. The connection will be kept alive across 
-##  multiple remote procedure calls until it will be closed with
+##  multiple remote procedure calls until it is closed with
 ##  <Ref Func="CloseSCSCPconnection"/>.
 ##  <Example>
 ##  <![CDATA[

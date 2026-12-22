@@ -230,14 +230,14 @@ DeclareGlobalFunction( "SCSCP_GET_SIGNATURE" );
 ##  <Description>
 ##  For a string <A>procname</A> and a function <A>procfunc</A>, <Ref
 ##  Func="InstallSCSCPprocedure" /> makes the <A>procfunc</A> available as
-##  SCSCP procedure under the name <A>procname</A>, adding it to the
+##  an SCSCP procedure under the name <A>procname</A>, adding it to the
 ##  transient &OpenMath; content dictionary <C>scscp_transient_1</C> that
 ##  will exist during the service lifetime.
 ##  <P/>
 ##  The second argument <A>procfunc</A> may be either a standard or 
 ##  user-defined &GAP; function (procedure, operation, etc.).
 ##  <P/>
-##  The rest of arguments are optional 
+##  The rest of the arguments are optional 
 ##  and may be used in a number of combinations:
 ##  <List>
 ##  <Item>
@@ -275,7 +275,7 @@ DeclareGlobalFunction( "SCSCP_GET_SIGNATURE" );
 ##    <C>scscp2.symbol_set_all</C> symbol (this will be assumed by default 
 ##    if the signature will be omitted). 
 ##    <P/>
-##    If more detailed description of allowed arguments is needed, the 
+##    If a more detailed description of allowed arguments is needed, the 
 ##    signature record (one for all arguments or a specific one) may 
 ##    have components <C>CDgroups</C>, <C>CDs</C> and <C>Symbols</C>. 
 ##    The first two are lists of names of content dictionary groups and 
@@ -294,7 +294,7 @@ DeclareGlobalFunction( "SCSCP_GET_SIGNATURE" );
 ##  </List>
 ##  
 ##  In the following example we define the function <C>WS_Factorial</C>
-##  that takes an integers and returns its factorial, using only mandatory
+##  that takes an integer and returns its factorial, using only mandatory
 ##  arguments of <Ref Func="InstallSCSCPprocedure" />:
 ##  
 ##  <Log>
@@ -307,7 +307,7 @@ DeclareGlobalFunction( "SCSCP_GET_SIGNATURE" );
 ##  In the following example we install the procedure that will accept a list
 ##  of permutations and return the number in the &GAP; Small Groups library
 ##  of the group they generate (for the sake of simplicity we omit tests of
-##  validity of arguments, availability of <C>IdGroup</C> for groups of given 
+##  validity of arguments, availability of <C>IdGroup</C> for groups of a given 
 ##  order etc.)
 ##  
 ##  <Log>
@@ -345,11 +345,11 @@ DeclareGlobalFunction( "SCSCP_GET_SIGNATURE" );
 ##  Note that it is quite acceptable to overstate the signature of the
 ##  procedure and use only mandatory arguments in a call to <Ref
 ##  Func="InstallSCSCPprocedure" />, which will be installed then as a
-##  procedure that can accept arbitrary number of arguments encoded without any
+##  procedure that can accept an arbitrary number of arguments encoded without any
 ##  restrictions on &OpenMath; symbols used, because anyway the &GAP; system
 ##  will return an error in case of the wrong number or type of arguments,
 ##  though it might be a good practice to give a way to the client to get more
-##  precise procedure description a priori, that is before sending request. See
+##  precise procedure description a priori, that is before sending a request. See
 ##  <Ref Sect="SpecialProcedures" /> about utilities for obtaining such
 ##  information about the &SCSCP; service.
 ##  <P/>
@@ -392,7 +392,7 @@ DeclareGlobalFunction( "InstallSCSCPprocedure" );
 ##       <Item>
 ##           when <A>servertype</A> is a string, for example,
 ##           <File>"scscp.gap-system.org"</File>, the server will 
-##           be accessible only by specified server name (this may be useful
+##           be accessible only by the specified server name (this may be useful
 ##           to manage accessibility if, for example,
 ##           the hardware has several network interfaces). 
 ##       </Item>
@@ -488,7 +488,7 @@ DeclareGlobalFunction( "PingStatistic" );
 ##  Initialises &SCSCP; session and negotiates with the server about the
 ##  version of the protocol. Returns the string with the <C>service_id</C>
 ##  (which may be used later as a part of the call identifier) or causes
-##  an error message if can not perform these tasks.
+##  an error message if it can not perform these tasks.
 ##  <Example>
 ##  <![CDATA[
 ##  gap> s := InputOutputTCPStream("localhost",26133);
@@ -536,7 +536,7 @@ DeclareGlobalFunction( "StartSCSCPsession" );
 ##  <P/>
 ##  Since <Ref Func="EvaluateBySCSCP" /> combines <Ref Func="NewProcess" /> 
 ##  and <Ref Func="CompleteProcess" />, it accepts all options which may be
-##  used by that functions ( <C>output</C>, <C>cd</C> and 
+##  used by those functions ( <C>output</C>, <C>cd</C> and 
 ##  <C>debuglevel</C>  ) with the same meanings.
 ##  <Example>
 ##  <![CDATA[
@@ -573,7 +573,7 @@ DeclareGlobalFunction( "EvaluateBySCSCP" );
 ##  <Description>
 ##  This function is constructed using the <Ref Func="FirstProcess"/>.
 ##  It is useful when it is not known which particular method is
-##  more efficient, because it allows to call in parallel several procedures
+##  more efficient, because it allows one to call in parallel several procedures
 ##  (given by the list of their names <A>commands</A>) 
 ##  with the same list of arguments <A>listargs</A> (having
 ##  the same meaning as in <Ref Func="EvaluateBySCSCP"/>)
@@ -616,7 +616,7 @@ DeclareGlobalFunction( "ParQuickWithSCSCP" );
 ##  (&SCSCP; servers) which obtain pieces of work from the client, perform the
 ##  required job and report back with the result, waiting for the next job.
 ##  <P/>
-##  It returns the list of the same length as <A>listargs</A>, <M>i</M>-th
+##  It returns a list of the same length as <A>listargs</A>, <M>i</M>-th
 ##  element of which is the result of calling the procedure <A>procname</A>
 ##  with the argument <A>listargs[i]</A>.
 ##  <P/>
@@ -627,7 +627,7 @@ DeclareGlobalFunction( "ParQuickWithSCSCP" );
 ##  the search for new services will be performed (if not given the default
 ##  value is zero meaning no such search at all). There is also a boolean
 ##  option <C>noretry</C> which, if set to <K>true</K>, means that no retrying
-##  calls will be performed if the timeout is exceeded and an incomplete resut
+##  calls will be performed if the timeout is exceeded and an incomplete result
 ##  may be returned.
 ##  <Example>
 ##  <![CDATA[
@@ -671,11 +671,11 @@ DeclareGlobalFunction( "ParListWithSCSCP" );
 ##  <Description>
 ##  Returns the record with components corresponding to content dictionaries.
 ##  The name of each component is the name of the content dictionary, and its
-##  the value is either a boolean or a list of strings. In case it's value is
+##  value is either a boolean or a list of strings. In case its value is
 ##  a list, it contains names of symbols from the corresponding content
 ##  dictionary which are allowed to appear as a <Q>head</Q> symbol (i.e. the
 ##  first child of the outermost <C>&lt;OMA></C>) in an &SCSCP; procedure call
-##  to the &SCSCP; server running at <A>server</A><C>:</C><A>port</A>. If it's
+##  to the &SCSCP; server running at <A>server</A><C>:</C><A>port</A>. If its
 ##  value is <K>true</K>, it means the server allows all symbols from the
 ##  corresponding content dictionary.
 ##  <P/>
@@ -800,7 +800,7 @@ DeclareGlobalFunction( "GetSignature" );
 ##  By default, the name of the transient content dictionary 
 ##  for the &GAP; &SCSCP; server is <C>scscp_transient_1</C>.
 ##  Other systems may use transient content dictionaries with
-##  another names, which, however, must always begin with
+##  other names, which, however, must always begin with
 ##  <C>scscp_transient_</C> and may be guessed from the output
 ##  of <Ref Func="GetAllowedHeads"/>.
 ##  <Example>

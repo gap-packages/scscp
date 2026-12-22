@@ -19,7 +19,7 @@
 ##  Streams in the category <Ref Filt="IsInputOutputTCPStream"/> 
 ##  are created with the help of the function
 ##  <Ref Func="InputOutputTCPStream" Label="for client" /> with
-##  one or two arguments dependently on whether they will be
+##  one or two arguments depending on whether they will be
 ##  used in the client or server mode. Examples of their creation
 ##  and usage will be given in subsequent sections.
 ##  </Description>
@@ -72,7 +72,7 @@ InputOutputTCPStreamDefaultType :=
 ##  <Ref Filt="IsInputOutputTCPStream"/> which will use this socket to 
 ##  accept incoming connections. 
 ##  In most cases, the one-argument version is called automatically 
-##  from <Ref Func="RunSCSCPserver"/> rather then manually.    
+##  from <Ref Func="RunSCSCPserver"/> rather than manually.    
 ##  <P/>   
 ##  The version with two arguments, a string <A>host</A> and an integer
 ##  <A>port</A>, must be called from the &SCSCP; client. It returns a stream 

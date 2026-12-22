@@ -4,7 +4,7 @@
 <Section Label="InstallProcedures">
 <Heading>Installation of &SCSCP; procedures</Heading>
 
-There may various ways to run &SCSCP; server, for example:
+There may be various ways to run an &SCSCP; server, for example:
 <List>
 <Item>
 allowing generic services like evaluation of arbitrary &OpenMath; code;
@@ -21,7 +21,7 @@ exposed to the client. To achieve this, before starting &SCSCP; service its
 provider must call the function <Ref Func="InstallSCSCPprocedure" /> to make 
 required procedures <Q>visible</Q> for the client. 
 <P/>
-Additionally, the service can be made made accessible only for clients running 
+Additionally, the service can be made accessible only for clients running 
 on the same computer, or accessible only through a particular network interface,
 or generally accessible. This customization is made at the stage of starting 
 the &SCSCP; server with the function <Ref Func="RunSCSCPserver" />.
@@ -50,7 +50,7 @@ the &SCSCP; server with the function <Ref Func="RunSCSCPserver" />.
 
 <#Include Label="RunSCSCPserver"/>
 
-Actually, there is more than one way to run &GAP; &SCSCP; server:
+Actually, there is more than one way to run the &GAP; &SCSCP; server:
 <List>
     <Item>from the &GAP; session as shown in the example above;
     </Item>
