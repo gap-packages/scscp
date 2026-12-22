@@ -253,7 +253,7 @@ end);
 ##  to visualize the performance of parallel programs written in functional 
 ##  programming language Eden, and now distributed under the 
 ##  GNU Public License and available from
-##  <URL>http://www.mathematik.uni-marburg.de/~eden/?content=EdenTV</URL>.
+##  <URL>https://hackage.haskell.org/package/edentv</URL>.
 ##  <P/>
 ##  Called with the string containing the name of the test, this function
 ##  turns on writing information about key activity events into trace files in
