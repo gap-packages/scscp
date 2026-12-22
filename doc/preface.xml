@@ -11,7 +11,7 @@ Using the &SCSCP; package, &GAP; can communicate locally or remotely with any
 other &OpenMath;-enabled &SCSCP;-compliant application which may be not only 
 another computer algebra system but also another instance of the &GAP; system
 or even, for example, an external Java or C/C++ application via libraries
-<URL>http://java.symcomp.org/</URL> 
+<URL>https://web.archive.org/web/20180314044635/http://java.symcomp.org/</URL> 
 or <URL>http://www.imcce.fr/Equipes/ASD/trip/scscp/</URL>
 providing an &SCSCP; API. Such communication will go in a seamless manner 
 for the &GAP; user, since all conversions from &GAP; to &OpenMath; and

@@ -51,7 +51,7 @@ Persons := [
     IsAuthor      := true,
     IsMaintainer  := true,
     Email         := "sal@cs.st-and.ac.uk",
-    WWWHome       := "http://www.cs.st-and.ac.uk/~sal/",
+    WWWHome       := "https://www.st-andrews.ac.uk/computer-science/people/sl4/",
     PostalAddress := Concatenation( [
                      "School of Computer Science\n",
                      "University of St Andrews\n",
